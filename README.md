@@ -1,6 +1,6 @@
 # Painel · Eixos Estratégicos e ODS
 
-Painel interativo que relaciona os 6 eixos estratégicos aos Objetivos de Desenvolvimento Sustentável (ODS 1 a 18). Traz os 150 fatores do diagnóstico PICAPS, com definições e ícones, as metas dos ODS ligadas a cada eixo e os equipamentos públicos do território.
+Painel interativo que relaciona os 6 eixos estratégicos aos Objetivos de Desenvolvimento Sustentável (ODS 1 a 18). Traz os 150 fatores do diagnóstico PICAPS, com definições e ícones, todas as metas dos ODS ligados a cada eixo (179) e os equipamentos públicos do território.
 
 ## Conteúdo
 
@@ -22,6 +22,7 @@ Painel interativo que relaciona os 6 eixos estratégicos aos Objetivos de Desenv
 
 ## Status do conteúdo
 
-- As metas dos ODS 1 a 17 são resumos das metas da Agenda 2030 (ONU). As metas do ODS 18 resumem o ODS 18, Igualdade Étnico-Racial (CNODS, iniciativa voluntária do Brasil).
-- Ainda precisam ser validados pela equipe: a escolha de metas por eixo e a ligação entre equipamentos e eixos.
+- Cada eixo reúne todas as metas dos ODS ligados a ele no diagrama dos 6 eixos: 179 metas no total, sendo 169 dos ODS 1 a 17 e 10 do ODS 18.
+- As metas dos ODS 1 a 17 são resumos das metas da Agenda 2030 (ONU), conforme o IPEA. As do ODS 18 resumem a cartilha de metas e indicadores do ODS 18, Igualdade Étnico-Racial (CNODS).
+- Ainda precisa ser validada pela equipe: a ligação entre equipamentos e eixos.
 - Os ícones de equipamentos públicos são provisórios.
